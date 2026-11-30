@@ -114,7 +114,7 @@ h1.in .hl path{stroke-dashoffset:0}
 .gr-btn{width:100%;justify-content:center;margin-top:18px}
 .gr-btn svg{width:18px;height:18px}
 .gr-btn:hover svg{transform:none}
-.stack .sticker{left:auto;right:330px;top:0}
+.stack .sticker{left:auto;right:374px;top:-52px}
 /* stats row */
 .stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
 .stat{padding:22px 20px 26px;border-right:1px solid var(--line)}
@@ -243,6 +243,213 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
 .p-foot .send svg{width:20px}
 .p-foot small{display:block;text-align:center;font-size:11.5px;color:var(--muted);margin-top:8px}
 
+
+/* ---------- products ---------- */
+[id]{scroll-margin-top:84px}
+.plist{padding:18px 16px 8px;transform:rotate(-1.5deg)}
+.plist .gr-k{display:block;padding:0 6px 12px}
+.pl{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:12px 6px;border-top:1px solid var(--line);border-radius:10px;transition:background .3s,transform .4s var(--ease)}
+.pl:hover{background:var(--mint-2);transform:translateX(4px)}
+.pl img,.pl .tile{width:48px;height:48px;border-radius:12px;flex:none}
+.pl b{display:block;font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:-.02em;line-height:1.2}
+.pl small{display:block;color:var(--muted);font-size:13.5px;line-height:1.3;margin-top:2px}
+.pl .chip{white-space:nowrap}
+.tile{display:block;background:linear-gradient(180deg,#27408f,#f0b27a)}
+
+.apps,.games{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.games{margin-top:22px}
+.card{background:#fff;border:1px solid var(--line-2);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .5s var(--ease);transform-origin:50% 100%;will-change:transform}
+.card:hover{box-shadow:0 30px 60px -34px rgba(13,31,27,.45)}
+.card-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.card-top{display:flex;align-items:center;gap:14px}
+.card-top img{width:56px;height:56px;border-radius:14px;flex:none}
+.card h3{font-family:var(--display);font-weight:800;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.04em;line-height:1.05}
+.card .what{color:var(--ink-2);margin-top:14px;font-size:16.5px}
+.card .tagline{margin-top:8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:22px}
+.acts .btn{padding:12px 18px;font-size:15px}
+.acts .btn svg{width:17px;height:17px}
+.acts .btn:hover svg{transform:none}
+.facts{list-style:none;display:grid;gap:9px;margin-top:16px}
+.facts li{position:relative;padding-left:22px;font-size:15.5px;color:var(--ink-2)}
+.facts li::before{content:"";position:absolute;left:0;top:11px;width:10px;height:2px;background:var(--teal)}
+.more{font-size:14px;color:var(--muted);margin-top:14px}
+.more a{color:var(--teal-d);font-weight:700;text-decoration:underline}
+
+/* app demos */
+.demo{position:relative;height:270px;overflow:hidden;border-bottom:1px solid var(--line)}
+.demo.ts{background:linear-gradient(180deg,#3350e0,#3d73f5);color:#fff;padding:22px 26px}
+.ts-top{display:flex;align-items:baseline;justify-content:space-between}
+.ts-top small{opacity:.8;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.ts-top b{font-family:var(--display);font-weight:800;font-size:38px;letter-spacing:-.04em}
+.ts-list{display:grid;gap:8px;margin-top:14px}
+.ts-row{display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border-radius:12px;padding:9px 14px;font-size:15px;font-weight:600;animation:tsin .5s var(--ease) both}
+.ts-row i{font-style:normal;font-size:17px}
+.ts-row span{margin-left:auto;font-family:var(--mono);font-weight:700;font-size:14px}
+@keyframes tsin{from{opacity:0;transform:translateY(-14px) scale(.96)}}
+.ts-btn{position:absolute;right:22px;bottom:20px;width:54px;height:54px;border-radius:50%;background:#fff;color:#3350e0;display:grid;place-items:center;font:800 28px/1 var(--display);box-shadow:0 12px 24px -8px rgba(0,0,0,.4)}
+.ts-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #fff;opacity:0}
+.ts-btn.tap{animation:tap .45s var(--ease)}
+.ts-btn.tap::after{animation:ring .6s var(--ease)}
+@keyframes tap{40%{transform:scale(.86)}}
+@keyframes ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2)}}
+.ts-hint{position:absolute;left:26px;bottom:34px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+
+.demo.dm{background:var(--paper-2);padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.dm-in,.dm-out,.dm-mid,.dm-ok{opacity:0;animation:8s var(--ease) infinite both}
+.dm-in{display:flex;align-items:center;gap:10px;animation-name:dm1}
+.dm-in .who{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f9a03f,#e0457b);flex:none}
+.dm-in p{background:#fff;border:1px solid var(--line);border-radius:14px;border-bottom-left-radius:4px;padding:8px 13px;font-size:15px}
+.dm-in p b{font-weight:700}
+.dm-in p mark{background:var(--mint);color:var(--teal-d);font-weight:700;border-radius:5px;padding:1px 6px}
+.dm-mid{align-self:center;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);animation-name:dm2}
+.dm-mid i{width:5px;height:5px;border-radius:50%;background:var(--teal);animation:bounce 1s infinite}
+.dm-mid i:nth-child(2){animation-delay:.15s}.dm-mid i:nth-child(3){animation-delay:.3s}
+.dm-out{align-self:flex-end;max-width:82%;background:linear-gradient(135deg,#2f7df6,#5a4bf0);color:#fff;border-radius:16px;border-bottom-right-radius:4px;padding:10px 14px;font-size:15px;animation-name:dm3}
+.dm-out span{display:block;margin-top:7px;background:rgba(255,255,255,.2);border-radius:9px;padding:6px 10px;font-family:var(--mono);font-size:12.5px;font-weight:700}
+.dm-ok{align-self:flex-end;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--teal-d);animation-name:dm4}
+.dm-ok svg{width:16px}
+@keyframes dm1{0%,4%{opacity:0;transform:translateY(10px)}9%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes dm2{0%,20%{opacity:0}25%,40%{opacity:1}46%,100%{opacity:0}}
+@keyframes dm3{0%,42%{opacity:0;transform:translateY(10px) scale(.96)}48%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes dm4{0%,56%{opacity:0;transform:scale(.8)}61%,92%{opacity:1;transform:none}100%{opacity:0}}
+
+/* offer */
+.offer{position:relative;margin-top:20px;border:1.5px dashed var(--ink);border-radius:16px;padding:20px 18px 16px;background:#fff9e3}
+.offer .tag{position:absolute;left:14px;top:-12px;background:var(--ink);color:#ffe27a;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:6px;transform:rotate(-2deg)}
+.offer b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.035em;line-height:1.1}
+.offer p{font-size:15px;color:var(--ink-2);margin-top:6px}
+.offer small{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+.offer .btn{width:100%;justify-content:center;margin-top:14px}
+
+/* ---------- Himalaya Ride: pinned 3D scene driven by the scroll ---------- */
+.ride{position:relative;height:580vh;padding:0;margin-top:110px;background:#0b1320;color:#fff}
+.ride-pin{contain:paint}
+.ride-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.ride-poster,.ride canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ride-poster{object-fit:cover}
+.ride canvas{opacity:0;transition:opacity 1.1s}
+.ride.ready canvas{opacity:1}
+.ride-scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(6,12,22,.62) 0,rgba(6,12,22,0) 24%,rgba(6,12,22,0) 46%,rgba(6,12,22,.86) 100%)}
+.ride-hud{position:absolute;left:0;right:0;top:84px;display:flex;justify-content:center;gap:8px;padding:0 12px;transition:opacity .5s}
+.ride-hud span{display:flex;flex-direction:column;gap:1px;min-width:98px;padding:8px 12px;border-radius:10px;background:rgba(8,14,24,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12)}
+.ride-hud small{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ffb629}
+.ride-hud b{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ride-load{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:rgba(8,14,24,.6);transition:opacity .5s}
+.ride.ready .ride-load,.ride.static .ride-load{opacity:0}
+.beat{position:absolute;left:0;right:0;bottom:0;padding-bottom:calc(58px + env(safe-area-inset-bottom));opacity:0;pointer-events:none;will-change:opacity,transform}
+.beat.on{pointer-events:auto}
+.beat .k{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0b1320;background:#ffb629;padding:5px 10px;border-radius:6px;margin-bottom:16px}
+.beat h2{font-size:clamp(46px,9.5vw,132px);line-height:.88;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.45)}
+.beat h3{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,64px);letter-spacing:-.045em;line-height:1;max-width:14em;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.beat h3 em{font-style:normal;color:#ffb629}
+.beat p{margin-top:14px;max-width:520px;color:#dbe3ee;font-size:clamp(16px,1.5vw,19px);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.beat .acts{padding-top:22px;margin:0}
+.beat .btn-ink{background:#ffb629;color:#0b1320;box-shadow:4px 4px 0 #fff}
+.beat .btn-ink:hover{box-shadow:6px 6px 0 #fff}
+.beat .btn-line{border-color:#fff;color:#fff}
+.beat .btn-line:hover{background:#fff;color:#0b1320}
+.ride-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.16)}
+.ride-bar i{display:block;height:100%;background:#ffb629;transform-origin:left;transform:scaleX(0)}
+.ride-hint{position:absolute;right:26px;bottom:104px;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;transition:opacity .4s}
+.ride-hint i{width:22px;height:34px;border:2px solid #fff;border-radius:12px;position:relative}
+.ride-hint i::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#ffb629;animation:wheel 1.4s ease-in-out infinite}
+@keyframes wheel{to{transform:translateY(11px);opacity:0}}
+.ride.static{height:auto}
+.ride.static .ride-pin{position:relative;height:auto;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:46svh}
+.ride.static .beat{position:relative;opacity:1!important;transform:none!important;pointer-events:auto;padding-bottom:34px}
+.ride.static .only3d,.ride.static .beat:not(.keep),.ride.static .ride-hud,.ride.static .ride-bar,.ride.static .ride-hint,.ride.static canvas{display:none}
+
+/* ---------- Ghat Racers: pinned section, real screenshots swing in as you scroll ---------- */
+.ghx{background:#0c2420;margin-top:0;height:520vh}
+.ghx .ride-scrim{background:linear-gradient(180deg,rgba(6,18,16,.6) 0,rgba(6,18,16,0) 22%,rgba(6,18,16,0) 40%,rgba(6,18,16,.9) 100%)}
+.gl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:transform,opacity;backface-visibility:hidden}
+.gl:first-of-type{opacity:1}
+.rain{position:absolute;left:0;top:-480px;width:calc(100% + 120px);height:calc(100% + 480px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='160'%3E%3Cg stroke='%23fff' stroke-width='1.2' stroke-linecap='round' opacity='.3'%3E%3Cpath d='M100 10l-5 20M50 70l-5 20M20 122l-5 20M78 110l-4 16'/%3E%3C/g%3E%3C/svg%3E");animation:rain 1.1s linear infinite;pointer-events:none}
+@keyframes rain{to{transform:translate(-120px,480px)}}
+.ghx:not(.on) .rain{animation-play-state:paused}
+.ghx .beat .k{background:#f2c230}
+.ghx .beat h3 em{color:#f2c230}
+.ghx .beat .btn-ink{background:#f2c230}
+.ghx .ride-bar i{background:#f2c230}
+.ghx .more{color:#c9d6d2;margin-top:16px}
+.ghx .more a{color:#fff}
+.gh-count{position:absolute;right:18px;top:84px;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:10px;background:rgba(6,18,16,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)}
+.gh-count b{color:#f2c230;font-size:14px}
+.ghx.static .gl:not(:first-of-type),.ghx.static .gh-count{display:none}
+.ghx.static .gl{opacity:1!important;transform:none!important}
+
+.shots{background:#0b1320;color:#fff;padding:90px 0 110px}
+.shots h3{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.6vw,46px);letter-spacing:-.04em;line-height:1.02}
+.shots h3 em{font-style:normal;color:#ffb629}
+.shots .sub{color:#b9c4d4;margin-top:12px;max-width:560px}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(20px,calc((100vw - 1240px)/2)) 12px;margin-top:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;perspective:1400px}
+.reel::-webkit-scrollbar{display:none}
+.shot{flex:none;width:min(82vw,620px);scroll-snap-align:center;border-radius:16px;overflow:hidden;background:#111a2a;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px -30px #000;will-change:transform}
+.shot img{width:100%;aspect-ratio:1280/589;object-fit:cover}
+.shot figcaption{padding:12px 16px 14px;font-size:14.5px;color:#cfd8e6}
+.shot figcaption b{color:#fff;font-weight:700}
+.shots .cred{margin-top:22px;font-size:12px;color:#7f8ba0;max-width:760px}
+@media (max-height:520px){
+  .ride-hud{top:70px}
+  .ride-hud span{padding:5px 10px;min-width:0}
+  .ride-hud b{font-size:13px}
+  .gh-count{top:70px}
+  .beat{padding-bottom:16px}
+  .beat .k{margin-bottom:8px;font-size:10.5px}
+  .beat h2{font-size:clamp(30px,7vw,52px)}
+  .beat h3{font-size:clamp(20px,4.6vw,32px)}
+  .beat p{margin-top:6px;font-size:14px;max-width:62vw}
+  .beat .acts{padding-top:10px}
+  .beat .acts .btn{padding:9px 14px;font-size:14px;flex:0 1 auto}
+  .ride-hint{display:none}
+}
+
+@media (max-width:640px){
+  .ghx{height:480vh}
+  .gh-count{top:74px;right:12px;font-size:10.5px;padding:7px 10px}
+  .beat h2{font-size:clamp(40px,13.5vw,64px)}
+  .beat h3{font-size:clamp(26px,8.4vw,40px)}
+  .ride{margin-top:76px;height:540vh}
+  .ride-hud{top:74px;gap:6px}
+  .ride-hud span{min-width:0;flex:1;padding:7px 9px}
+  .ride-hud b{font-size:14px}
+  .ride-hud small{font-size:9px}
+  .beat{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+  .beat .wrap{padding-right:56px}
+  .beat p{font-size:15.5px;line-height:1.5}
+  .beat .acts .btn{flex:1 1 100%}
+  .ride-hint{display:none}
+  .shots{padding:64px 0 76px}
+  .reel{gap:12px;padding-top:26px}
+}
+@media (max-width:980px){
+  .apps,.games{grid-template-columns:1fr}
+  .plist{transform:none}
+}
+@media (max-width:640px){
+  .plist{padding:14px 10px 6px}
+  .pl{grid-template-columns:44px 1fr auto;gap:10px;padding:11px 4px}
+  .pl img,.pl .tile{width:44px;height:44px}
+  .pl small{font-size:13px}
+  .pl .chip{font-size:10px;padding:4px 7px}
+  .apps,.games{gap:18px}
+  .games{margin-top:18px}
+  .card{border-radius:20px}
+  .card:hover{box-shadow:none}
+  .card-body{padding:20px 18px 22px}
+  .card-top img{width:50px;height:50px}
+  .demo{height:258px}
+  .demo.ts{padding:20px 18px}
+  .demo.dm{padding:18px 16px}
+  .acts .btn{flex:1 1 100%;justify-content:center;padding:14px 18px}
+  .hud{font-size:10.5px;padding:5px 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  .dm-in,.dm-out,.dm-ok{opacity:1}
+  .rain{display:none}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .hero-grid{grid-template-columns:1fr}
@@ -352,7 +559,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
   <div class="wrap bar-in">
     <a class="brand" href="#top"><img class="logo" src="assets/logo.svg" alt="">soothram</a>
     <nav class="menu">
-      <a href="#services">Services</a><a href="#ask">Start a project</a><a href="#guides">Free guides</a>
+      <a href="#products">Products</a><a href="#services">Services</a><a href="#ask">Start a project</a><a href="#guides">Free guides</a>
     </nav>
     <button class="btn btn-ink btn-sm" data-chat>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Start a project</span></button>
@@ -369,7 +576,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
       <div class="cta reveal">
         <button class="btn btn-ink" data-chat>Tell me what you need
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        <a class="btn btn-line" href="#services">See services</a>
+        <a class="btn btn-line" href="#products">See my products</a>
       </div>
     </div>
 
@@ -378,17 +585,12 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
         <svg class="ring" viewBox="0 0 132 132"><defs><path id="c" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#c" textLength="320">Built with AI · Made in Kerala · </textPath></text></svg>
         <span class="core">AI</span>
       </div>
-      <div class="gr">
-        <img class="gr-shot" src="assets/ghat-racers.png" alt="Ghat Racers game icon: a bus on a winding ghat road">
-        <div class="gr-body">
-          <span class="mono gr-k">My game</span>
-          <b class="gr-t">Ghat Racers</b>
-          <p class="gr-d">Race a bus, bike or scooter up the hairpins of a monsoon ghat road.</p>
-          <div class="tagline"><span class="chip g">iPhone · Live</span><span class="chip soon">Android · Coming soon</span></div>
-          <a class="btn btn-ink gr-btn" href="https://apps.apple.com/in/app/ghat-racers/id6831315301" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.9-4.2zM13.9 5.4c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
-            Download on iPhone</a>
-        </div>
+      <div class="gr plist">
+        <span class="mono gr-k">My products</span>
+        <a class="pl" href="#ride"><svg class="tile" viewBox="0 0 48 48" aria-hidden="true"><circle cx="35" cy="15" r="5" fill="#fff3cf"/><path d="M0 48V32l11-13 8 9 9-15 20 24v11z" fill="#8fa6cf"/><path d="M28 13l6 8-4-1-2 3-3-4z" fill="#fff"/><path d="M0 48V40q12-7 24-3t24-2v13z" fill="#9a7554"/></svg><span><b>Himalaya Ride</b><small>Bike trip game, Manali to Leh</small></span><span class="chip">Soon</span></a>
+        <a class="pl" href="#ghat"><img src="assets/ghat-icon.png" alt=""><span><b>Ghat Racers</b><small>Kerala ghat road bus game</small></span><span class="chip g">Live</span></a>
+        <a class="pl" href="#commentdm"><img src="assets/commentdm.png" alt=""><span><b>CommentDM</b><small>Auto DM for Instagram comments</small></span><span class="chip soon">2 months free</span></a>
+        <a class="pl" href="#tapspend"><img src="assets/tapspend.png" alt=""><span><b>TapSpend</b><small>One-tap expense tracker</small></span><span class="chip g">Live</span></a>
       </div>
     </div>
   </div>
@@ -398,7 +600,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
       <div class="stat"><b data-count="1" data-suffix="M+">0</b><span>views in the last 30 days</span></div>
       <div class="stat"><b data-count="127" data-suffix="K+">0</b><span>likes, comments &amp; shares in 30 days</span></div>
       <div class="stat"><b data-count="8.7" data-dec="1" data-suffix="K+">0</b><span>followers on Instagram</span></div>
-      <div class="stat"><b data-count="3">0</b><span>products live today</span></div>
+      <div class="stat"><b data-count="4">0</b><span>apps &amp; games live today</span></div>
     </div>
   </div>
 
@@ -406,6 +608,160 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
     <span>WhatsApp auto-replies</span><span>iPhone apps</span><span>Kerala games</span><span>Websites</span><span>Order bots</span><span>AI in Malayalam</span>
     <span>WhatsApp auto-replies</span><span>iPhone apps</span><span>Kerala games</span><span>Websites</span><span>Order bots</span><span>AI in Malayalam</span>
   </div></div></div>
+</section>
+
+<section id="ride" class="ride" aria-label="Himalaya Ride, a 3D preview of the game">
+  <div class="ride-pin">
+    <img class="ride-poster" src="assets/him/shot-sarchu.jpg" alt="Himalaya Ride gameplay: a rider on an adventure bike on a high mountain road" loading="lazy">
+    <canvas id="rideGL" aria-hidden="true"></canvas>
+    <div class="ride-scrim"></div>
+    <span class="ride-load" aria-hidden="true">Loading the mountain…</span>
+    <div class="ride-hud" aria-hidden="true">
+      <span><small>Alt</small><b id="rAlt">4,280 m</b></span>
+      <span><small>Engine power</small><b id="rPow">58%</b></span>
+      <span><small>Manali → Leh</small><b id="rKm">Km 201.0</b></span>
+    </div>
+    <div class="ride-beats">
+      <div class="beat keep" data-a="0" data-b=".14"><div class="wrap">
+        <span class="k">New game · Releasing soon</span>
+        <h2>Himalaya<br>Ride</h2>
+        <p>For everyone who has dreamed of this road. <span class="only3d">This is the real bike and the real mountain from the game. Scroll to ride.</span></p>
+      </div></div>
+      <div class="beat" data-a=".17" data-b=".34"><div class="wrap">
+        <h3>The real road. <em>970 km of it.</em></h3>
+        <p>Built from real map and height data. Every bend is where it is in real life.</p>
+      </div></div>
+      <div class="beat" data-a=".37" data-b=".52"><div class="wrap">
+        <h3>This is <em>Gata Loops.</em></h3>
+        <p>The famous hairpins on the Manali to Leh highway, climbing past 4,600 m. One of 34 stages you can ride.</p>
+      </div></div>
+      <div class="beat" data-a=".55" data-b=".68"><div class="wrap">
+        <h3>Thin air. Cold wind. <em>Far from fuel.</em></h3>
+        <p>The higher you climb, the less power your engine has. Keep warm, rest, and plan your fuel.</p>
+      </div></div>
+      <div class="beat" data-a=".72" data-b=".86"><div class="wrap">
+        <h3>Climb as high as <em>5,791 m.</em></h3>
+        <p>Khardung La, Umling La, Pangong. Five journeys, and nine bikes to earn on the way.</p>
+      </div></div>
+      <div class="beat keep" data-a=".89" data-b="1"><div class="wrap">
+        <h3>Releasing soon on <em>iPhone and Android.</em></h3>
+        <p>Follow @soothram.ai and you will see it the day it is out.</p>
+        <div class="acts"><a class="btn btn-ink" href="https://www.instagram.com/soothram.ai/" target="_blank" rel="noopener">Follow for the release <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div></div>
+    </div>
+    <span class="ride-hint" aria-hidden="true"><i></i>Scroll to ride</span>
+    <div class="ride-bar" aria-hidden="true"><i id="rBar"></i></div>
+  </div>
+</section>
+<section class="shots" id="shots">
+  <div class="wrap">
+    <h3>No tricks. <em>This is the game on a phone.</em></h3>
+    <p class="sub">Real screenshots from the test build. Swipe to see more.</p>
+  </div>
+  <div class="reel">
+    <figure class="shot"><img src="assets/him/shot-sarchu.jpg" alt="Riding a broken road towards snow peaks, with altitude, fuel and warmth on screen" loading="lazy"><figcaption><b>Broken road, 4,288 m.</b> Altitude, fuel, warmth and rest are always on screen.</figcaption></figure>
+    <figure class="shot"><img src="assets/him/shot-manali.jpg" alt="Riding out of green Manali behind another rider" loading="lazy"><figcaption><b>Leaving Manali.</b> Green valleys first, then the high desert.</figcaption></figure>
+    <figure class="shot"><img src="assets/him/shot-riders.jpg" alt="Waving at riders resting beside the road" loading="lazy"><figcaption><b>Other riders on the road.</b> Wave, stop and help when someone is down.</figcaption></figure>
+    <figure class="shot"><img src="assets/him/shot-garage.jpg" alt="The garage screen showing the Tso 450 adventure bike and its specs" loading="lazy"><figcaption><b>The garage.</b> Every bike has its own power, weight and range.</figcaption></figure>
+    <figure class="shot"><img src="assets/him/shot-map.jpg" alt="The home screen with the route map from Manali to Leh, Khardung La, Pangong and Umling La" loading="lazy"><figcaption><b>The whole map.</b> Manali, Leh, Khardung La, Pangong, Umling La.</figcaption></figure>
+  </div>
+  <div class="wrap"><p class="cred">Terrain: Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA. Roads © OpenStreetMap contributors.</p></div>
+</section>
+
+<section id="ghat" class="ride ghx" aria-label="Ghat Racers, the Kerala bus game">
+  <div class="ride-pin">
+    <img class="gl" data-a="0" style="object-position:50% 50%" src="assets/ghat/bus-hairpin.jpg" alt="Ghat Racers gameplay: a bus climbing a hairpin bend on a rainy ghat road" loading="lazy">
+    <img class="gl" data-a=".17" style="object-position:50% 50%" src="assets/ghat/bus-speed.jpg" alt="The bus scoring a clean bend at hairpin 5 of 9" loading="lazy">
+    <img class="gl" data-a=".34" style="object-position:50% 50%" src="assets/ghat/bike-rain.jpg" alt="A bike leaning past a lorry in the rain" loading="lazy">
+    <img class="gl" data-a=".50" style="object-position:57% 50%" src="assets/ghat/scooter.jpg" alt="A scooter squeezing past traffic for a near miss" loading="lazy">
+    <img class="gl" data-a=".66" style="object-position:36% 50%" src="assets/ghat/garage.jpg" alt="The garage, with the bus and its colour choices" loading="lazy">
+    <img class="gl" data-a=".82" style="object-position:56% 50%" src="assets/ghat/bend.jpg" alt="A bike taking a wet bend beside a jeep" loading="lazy">
+    <div class="rain" aria-hidden="true"></div>
+    <div class="ride-scrim"></div>
+    <span class="gh-count" aria-hidden="true">Hairpin <b id="ghN">1</b> / 9</span>
+    <div class="ride-beats">
+      <div class="beat keep" data-a="0" data-b=".15"><div class="wrap">
+        <span class="k">Live on iPhone and Android · Free</span>
+        <h2>Ghat<br>Racers</h2>
+        <p>The Kerala bus game. <span class="only3d">These are real screenshots from the game. Scroll to climb.</span></p>
+      </div></div>
+      <div class="beat" data-a=".18" data-b=".32"><div class="wrap">
+        <h3>Nine hairpins. <em>Monsoon rain.</em></h3>
+        <p>Take a full-size bus up a wet ghat road, one bend at a time.</p>
+      </div></div>
+      <div class="beat" data-a=".35" data-b=".48"><div class="wrap">
+        <h3>Bus, bike <em>or scooter.</em></h3>
+        <p>Four rides: Ghat Bus, Thumper, Zippy and Scooter. The bikes lean, the bus owns the road.</p>
+      </div></div>
+      <div class="beat" data-a=".51" data-b=".64"><div class="wrap">
+        <h3>Honk <em>before the bend.</em></h3>
+        <p>Score for clean bends, the horn and near misses. The lorries do not wait.</p>
+      </div></div>
+      <div class="beat" data-a=".67" data-b=".80"><div class="wrap">
+        <h3>Make it <em>yours.</em></h3>
+        <p>Pick your ride and its colours in the garage.</p>
+      </div></div>
+      <div class="beat keep" data-a=".83" data-b="1"><div class="wrap">
+        <h3>Race your friends. <em>It is free.</em></h3>
+        <div class="acts">
+          <a class="btn btn-ink" href="https://apps.apple.com/in/app/bus-simulator-ghat-racers/id6831315301" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.9-4.2zM13.9 5.4c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg> App Store</a>
+          <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=ai.soothram.ghatracers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3.3v17.4c0 .6.7 1 1.2.7l15-8.7c.5-.3.5-1.1 0-1.4l-15-8.7C4.7 2.3 4 2.7 4 3.3z"/></svg> Google Play</a>
+        </div>
+        <p class="more">No download? <a href="https://devrinshadnk.github.io/churam/" target="_blank" rel="noopener">Play the Churam bus game in your browser</a></p>
+      </div></div>
+    </div>
+    <span class="ride-hint" aria-hidden="true"><i></i>Scroll to climb</span>
+    <div class="ride-bar" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">01 / APPS</span>
+      <div><h2>Two apps. <span class="t">Try them today.</span></h2>
+      <p>Both made with AI, both live. Tap one to get it.</p></div>
+    </div>
+
+    <div class="apps">
+      <article class="card" id="commentdm">
+        <div class="demo dm" aria-hidden="true">
+          <div class="dm-in"><span class="who"></span><p><b>anu.k</b> &nbsp;<mark>LINK</mark> please 🙌</p></div>
+          <div class="dm-mid"><i></i><i></i><i></i>CommentDM is sending</div>
+          <div class="dm-out">Hi Anu! Here is the link you asked for 👇<span>your-link.com/guide</span></div>
+          <div class="dm-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>DM delivered</div>
+        </div>
+        <div class="card-body">
+          <div class="card-top"><img src="assets/commentdm.png" alt="CommentDM app icon" loading="lazy"><div><h3>CommentDM</h3><div class="tagline"><span class="chip g">iPhone · Live</span><span class="chip">Android · Early access</span><span class="chip">Web</span></div></div></div>
+          <p class="what">Someone comments a word like "LINK" on your reel. CommentDM sends them your link by DM, on its own, and shows you proof that every DM was sent.</p>
+          <div class="offer" id="offer">
+            <span class="tag">Launch offer</span>
+            <b>2 months of the Multi plan, free.</b>
+            <p>Unlimited auto DMs for your reels. Install the app, sign in and connect your Instagram. Your 2 months start right away.</p>
+            <a class="btn btn-ink" href="https://go.commentdm.app/p/LAUNCH?r=site" target="_blank" rel="noopener">Claim 2 months free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <small>For the first 500 new accounts, until 31 Dec 2026<span id="offerLeft"></span>. iPhone and Android apps. One gift per Instagram account.</small>
+          </div>
+          <p class="more">Not ready? The free plan sends 500 DMs a month. <a href="https://commentdm.app" target="_blank" rel="noopener">See commentdm.app</a></p>
+        </div>
+      </article>
+
+      <article class="card" id="tapspend">
+        <div class="demo ts" aria-hidden="true">
+          <div class="ts-top"><small>Spent today</small><b id="tsTotal">₹0</b></div>
+          <div class="ts-list" id="tsList"></div>
+          <span class="ts-hint">One tap. Done.</span>
+          <div class="ts-btn" id="tsBtn">+</div>
+        </div>
+        <div class="card-body">
+          <div class="card-top"><img src="assets/tapspend.png" alt="TapSpend app icon" loading="lazy"><div><h3>TapSpend</h3><div class="tagline"><span class="chip g">iPhone · Live</span><span class="chip">Free</span></div></div></div>
+          <p class="what">The fastest way to note what you spend. Add an expense in one tap from your home screen, or with a tap on the back of your iPhone. No sign-up and no internet needed, and your data stays on your phone.</p>
+          <ul class="facts"><li>Home screen widget and Siri shortcut</li><li>See where your money goes, by day and by category</li><li>Free to use. Pro is a one-time purchase, no subscription</li></ul>
+          <div class="acts"><a class="btn btn-ink" href="https://apps.apple.com/app/id6787423616" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.9-4.2zM13.9 5.4c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg> Get it on iPhone</a></div>
+        </div>
+      </article>
+    </div>
+
+  </div>
 </section>
 
 <section id="work" hidden>
@@ -451,7 +807,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
 <section id="services" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="num">01 / SERVICES</span>
+      <span class="num">02 / SERVICES</span>
       <div><h2>What I can <span class="t">build for you.</span></h2>
       <p>For shops, creators and businesses in Kerala and the Gulf. We can talk in Malayalam or English.</p></div>
     </div>
@@ -479,7 +835,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
   <div class="wrap">
     <div class="ask reveal">
       <div>
-        <span class="num" style="color:#5fe0c4;border-color:#5fe0c4">02 / START A PROJECT</span>
+        <span class="num" style="color:#5fe0c4;border-color:#5fe0c4">03 / START A PROJECT</span>
         <h2 style="margin-top:22px">Tell me what you need. <span class="t">Get a free plan.</span></h2>
         <p class="sub">Answer a few quick questions in the chat. It takes under a minute. Then I reply personally with a plan and a clear price, usually within a day.</p>
         <button class="btn btn-ink" data-chat>Start the chat
@@ -517,7 +873,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--ink)}
     <div class="big">soothram<span class="t">.</span></div>
     <div class="foot">
       <span>© 2026 Soothram · AI developer, Kerala → UAE</span>
-      <span style="display:flex;gap:22px;flex-wrap:wrap"><a href="https://www.instagram.com/soothram.ai/" target="_blank" rel="noopener">Instagram</a><a href="#services">Services</a><a href="#" data-chat>Start a project</a></span>
+      <span style="display:flex;gap:22px;flex-wrap:wrap"><a href="https://www.instagram.com/soothram.ai/" target="_blank" rel="noopener">Instagram</a><a href="#products">Products</a><a href="#services">Services</a><a href="#" data-chat>Start a project</a></span>
     </div>
   </div>
 </footer>
@@ -589,6 +945,117 @@ window.SOOTHRAM_API = window.SOOTHRAM_API || "https://soothram-chat.devrinshadnk
     it.addEventListener('pointermove', e => { fl.style.left = e.clientX + 130 + 'px'; fl.style.top = e.clientY + 'px'; });
     it.addEventListener('pointerleave', () => fl.classList.remove('on'));
   });
+
+  /* ---------- app demos: they animate only while on screen (saves battery in the Instagram browser) ---------- */
+  const fmt = n => n.toLocaleString('en-IN');
+  const live = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('on', e.isIntersecting)), { threshold: .05 });
+  document.querySelectorAll('.demo').forEach(el => live.observe(el));
+
+  // TapSpend: one tap adds an expense
+  const tsList = $('#tsList'), tsTotal = $('#tsTotal'), tsBtn = $('#tsBtn');
+  const SPENDS = [['☕', 'Chai', 15], ['🍛', 'Lunch', 120], ['⛽', 'Petrol', 500], ['🛒', 'Groceries', 340]];
+  let tsI = 0, tsSum = 0;
+  const tsRow = ([ic, name, amt]) => { const r = document.createElement('div'); r.className = 'ts-row';
+    r.innerHTML = `<i>${ic}</i>${name}<span>₹${fmt(amt)}</span>`; return r; };
+  if (tsList && reduce) { SPENDS.slice(0, 2).forEach(sp => { tsList.prepend(tsRow(sp)); tsSum += sp[2]; }); tsTotal.textContent = '₹' + fmt(tsSum); }
+  else if (tsList) setInterval(() => {
+    if (!tsList.parentElement.classList.contains('on')) return;
+    if (tsI === SPENDS.length) { tsI = 0; tsSum = 0; tsList.innerHTML = ''; tsTotal.textContent = '₹0'; return; }
+    const sp = SPENDS[tsI++];
+    tsBtn.classList.remove('tap'); void tsBtn.offsetWidth; tsBtn.classList.add('tap');
+    setTimeout(() => {
+      tsList.prepend(tsRow(sp));
+      while (tsList.children.length > 2) tsList.lastChild.remove();
+      const from = tsSum, t0 = performance.now(); tsSum += sp[2]; const to = tsSum;
+      const tick = t => { const p = Math.min(Math.max((t - t0) / 450, 0), 1); tsTotal.textContent = '₹' + fmt(Math.round(from + (to - from) * p)); if (p < 1) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick);
+    }, 220);
+  }, 1500);
+
+  // CommentDM launch offer: show days left, hide it once it ends (31 Dec 2026, Dubai time)
+  const offer = $('#offer'), OFFER_END = Date.UTC(2026, 11, 31, 20, 0, 0);
+  if (offer) {
+    const left = Math.ceil((OFFER_END - Date.now()) / 864e5);
+    if (left <= 0) offer.hidden = true;
+    else if (left <= 45) $('#offerLeft').textContent = left === 1 ? ' (last day)' : ` (${left} days left)`;
+  }
+
+
+  /* ---------- 3D on scroll: cards tip up into place ---------- */
+  const c01 = v => Math.min(1, Math.max(0, v));
+  const tips = [...document.querySelectorAll('.card, .shot')];
+  function tip() {
+    const vh = innerHeight;
+    for (const el of tips) {
+      const r = el.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) continue;
+      const t = c01((vh - r.top) / (vh * .55)), e = 1 - Math.pow(1 - t, 3);
+      el.style.transform = t >= 1 ? '' : `perspective(1100px) translateY(${(1 - e) * 46}px) rotateX(${(1 - e) * 17}deg) scale(${.93 + .07 * e})`;
+      el.style.opacity = t >= 1 ? '' : .2 + .8 * e;
+    }
+  }
+
+  /* ---------- pinned sections: the scroll moves the words, the 3D ride and the Ghat Racers shots ---------- */
+  const forceP = new URLSearchParams(location.search).get('ridep');
+  function pinned(sec, extra) {            // returns a painter to call on every scroll frame
+    const beats = [...sec.querySelectorAll('.beat')].map(el => ({ el, a: +el.dataset.a, b: +el.dataset.b }));
+    const bar = sec.querySelector('.ride-bar i'), hint = sec.querySelector('.ride-hint');
+    return () => {
+      const r = sec.getBoundingClientRect(), span = r.height - innerHeight, seen = r.bottom > 0 && r.top < innerHeight;
+      sec.classList.toggle('on', seen); if (!seen) return;
+      const p = forceP != null ? +forceP : c01(-r.top / span), f = .03;
+      for (const { el, a, b } of beats) {
+        const o = Math.min(a === 0 ? 1 : c01((p - a) / f), b >= 1 ? 1 : c01((b - p) / f));
+        el.style.opacity = o; el.style.transform = `translateY(${(1 - o) * 28}px)`; el.classList.toggle('on', o > .5);
+      }
+      bar.style.transform = `scaleX(${p})`; if (hint) hint.style.opacity = p > .03 ? 0 : 1;
+      if (extra) extra(p);
+    };
+  }
+  const painters = [];
+  const ride = $('#ride');
+  if (ride) {
+    const rAlt = $('#rAlt'), rPow = $('#rPow'), rKm = $('#rKm');
+    const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; } })();
+    if (reduce || !webgl) ride.classList.add('static');
+    else {
+      painters.push(pinned(ride));
+      const near = new IntersectionObserver(es => {
+        if (!es.some(e => e.isIntersecting)) return; near.disconnect();
+        import('./assets/him/him3d.js').then(m => m.start({ section: ride, canvas: $('#rideGL'), base: 'assets/him/',
+          onReady: () => ride.classList.add('ready'),
+          onFrame: ({ alt, km }) => { rAlt.textContent = Math.round(alt).toLocaleString('en-US') + ' m'; rPow.textContent = Math.round(65 - (alt - 3565) * .0102) + '%'; rKm.textContent = 'Km ' + km.toFixed(1); },
+        })).catch(() => ride.classList.add('static'));
+      }, { rootMargin: '1500px' });
+      near.observe(ride);
+    }
+  }
+  const ghx = $('#ghat');
+  if (ghx) {
+    if (reduce) ghx.classList.add('static');
+    else {
+      const layers = [...ghx.querySelectorAll('.gl')].map(el => ({ el, a: +el.dataset.a })), ghN = $('#ghN');
+      painters.push(pinned(ghx, p => {
+        const tall = innerHeight > innerWidth * 1.2;      // phone upright: lift the shot so the words do not cover the bus
+        layers.forEach(({ el, a }, i) => {
+          const b = i < layers.length - 1 ? layers[i + 1].a : 1;
+          if (p > b + .08 && i < layers.length - 1) { el.style.visibility = 'hidden'; return; }   // fully covered by the next shot
+          el.style.visibility = '';
+          const t = i === 0 ? 1 : c01((p - a + .03) / .07), e = 1 - Math.pow(1 - t, 3), drift = c01((p - a) / (b - a)) * .09;
+          el.style.opacity = e;
+          el.style.transform = `perspective(1300px) translate(${(1 - e) * 34}%,${tall ? -8 : 0}%) rotateY(${(1 - e) * -42}deg) scale(${1.24 - .18 * e + drift + (tall ? .13 : 0)})`;
+        });
+        ghN.textContent = Math.min(9, 1 + Math.floor(p * 9));
+      }));
+    }
+  }
+  if (!reduce) {
+    let queued = false;
+    const onScroll = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; tip(); for (const f of painters) f(); }); };
+    addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
+    const reel = document.querySelector('.reel'); if (reel) reel.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
 
   /* ---------- visit counter (free, no cookies) ---------- */
   const STATS_API = (window.SOOTHRAM_API || '').replace(/\/$/, '');

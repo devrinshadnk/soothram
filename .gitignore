@@ -4,3 +4,4 @@ worker/.wrangler
 worker/.dev.vars
 .DS_Store
 _dist
+src/him3d/node_modules

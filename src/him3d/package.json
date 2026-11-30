@@ -1,0 +1,11 @@
+{
+  "name": "him3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild main.js --bundle --format=esm --minify --target=es2020 --outfile=../../assets/him/him3d.js",
+    "models": "gltf-transform meshopt ../../assets/him/bike.glb ../../assets/him/bike.glb"
+  },
+  "dependencies": { "three": "^0.170.0" },
+  "devDependencies": { "esbuild": "^0.24.0", "@gltf-transform/cli": "^4.1.0" }
+}
